@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 364" width="840" height="364" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" role="img">
+<style>
+.in { animation: show .4s ease-out var(--s) backwards; }
+@keyframes show { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="839" height="363" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M0.5 36.5H839.5" stroke="#30363d"/>
+<circle cx="22" cy="18" r="5.5" fill="none" stroke="#7d8590"/><circle cx="42" cy="18" r="5.5" fill="none" stroke="#7d8590"/><circle cx="62" cy="18" r="5.5" fill="none" stroke="#7d8590"/>
+<text x="420.0" y="23" fill="#7d8590" font-size="12" font-weight="400" text-anchor="middle" textLength="79.2" lengthAdjust="spacing" xml:space="preserve">man asadbek</text>
+<g class="in" style="--s:0.00s"><text x="28" y="66" fill="#7d8590" font-size="14" font-weight="400" text-anchor="start" textLength="781.2" lengthAdjust="spacing" xml:space="preserve">ASADBEK(1)                              User Commands                              ASADBEK(1)</text></g>
+<g class="in" style="--s:0.12s"><text x="28" y="106" fill="#e3b341" font-size="14" font-weight="700" text-anchor="start" textLength="33.6" lengthAdjust="spacing" xml:space="preserve">NAME</text></g>
+<g class="in" style="--s:0.18s"><text x="28" y="126" fill="#e6edf3" font-size="14" font-weight="400" text-anchor="start" textLength="310.8" lengthAdjust="spacing" xml:space="preserve">       asadbek - C low-level engineer</text></g>
+<g class="in" style="--s:0.30s"><text x="28" y="166" fill="#e3b341" font-size="14" font-weight="700" text-anchor="start" textLength="67.2" lengthAdjust="spacing" xml:space="preserve">SYNOPSIS</text></g>
+<g class="in" style="--s:0.36s"><text x="28" y="186" fill="#e6edf3" font-size="14" font-weight="400" text-anchor="start" textLength="596.4" lengthAdjust="spacing" xml:space="preserve">       asadbek [--memory] [--syscalls] [--asm] [--os] [--no-frameworks]</text></g>
+<g class="in" style="--s:0.48s"><text x="28" y="226" fill="#e3b341" font-size="14" font-weight="700" text-anchor="start" textLength="92.4" lengthAdjust="spacing" xml:space="preserve">DESCRIPTION</text></g>
+<g class="in" style="--s:0.54s"><text x="28" y="246" fill="#e6edf3" font-size="14" font-weight="400" text-anchor="start" textLength="562.8" lengthAdjust="spacing" xml:space="preserve">       Writes C close to the hardware. Cares about what every byte,</text></g>
+<g class="in" style="--s:0.60s"><text x="28" y="266" fill="#e6edf3" font-size="14" font-weight="400" text-anchor="start" textLength="554.4" lengthAdjust="spacing" xml:space="preserve">       pointer and syscall actually does. No frontend, no backend:</text></g>
+<g class="in" style="--s:0.66s"><text x="28" y="286" fill="#e6edf3" font-size="14" font-weight="400" text-anchor="start" textLength="168.0" lengthAdjust="spacing" xml:space="preserve">       only systems.</text></g>
+<g class="in" style="--s:0.78s"><text x="28" y="326" fill="#e3b341" font-size="14" font-weight="700" text-anchor="start" textLength="67.2" lengthAdjust="spacing" xml:space="preserve">SEE ALSO</text></g>
+<g class="in" style="--s:0.84s"><text x="28" y="346" fill="#e6edf3" font-size="14" font-weight="400" text-anchor="start" textLength="571.2" lengthAdjust="spacing" xml:space="preserve">       gcc(1), gdb(1), valgrind(1), objdump(1), make(1), syscalls(2)</text></g>
+</svg>
